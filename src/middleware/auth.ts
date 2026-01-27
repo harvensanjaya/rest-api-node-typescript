@@ -19,7 +19,6 @@ export const requireAdmin = (
   next: NextFunction,
 ) => {
   const user = res.locals.user;
-  console.log(user);
   if (!user || user.role !== "admin") {
     return res.sendStatus(403);
   }

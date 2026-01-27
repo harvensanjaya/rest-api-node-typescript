@@ -9,7 +9,7 @@
     // See also https://aka.ms/tsconfig/module
     "module": "commonjs",
     "target": "es2020",
-    "types": [],
+    "types": ["jest", "node"],
     // For nodejs:
     // "lib": ["esnext"],
     // "types": ["node"],
@@ -50,7 +50,7 @@
       "*": ["node_modules/*"]
     },
     "typeRoots": ["./src/types", "./node_modules/@types"]
-  }, 
+  },
   "include": ["src/**/*"],
   "exclude": ["node_modules/*"]
 }
